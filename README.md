@@ -102,8 +102,8 @@ gdg cloud lead -- sci-tech innovation hackathon winner -- sih 2025 finalist -- 1
 ### pune right now
 
 <!-- PUNE-WEATHER:START -->
-32c (30c feels) -- clear -- 24% humidity
-aqi 5/5 (hazardous) -- pm2.5 83.4 ug/m3 -- pune, in
+17c (17c feels) -- clouds -- 59% humidity
+aqi 5/5 (hazardous) -- pm2.5 84.0 ug/m3 -- pune, in
 <!-- PUNE-WEATHER:END -->
 
 <p align="center">
